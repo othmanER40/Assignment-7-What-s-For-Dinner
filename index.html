@@ -76,7 +76,203 @@
       </div>
     </nav>
 
+
+<section class="main py-5">
+  <div class="container">
+
+    <div class="card recipe-card border-0 shadow rounded-4 overflow-hidden" dir="ltr">
+      <div class="row g-0">
+
+        <!-- Left Image -->
+        <div class="col-md-5">
+          <div class="recipe-image">
+
+            <!-- Main Image -->
+            <img
+              src="images/food.jpg"
+              alt="Chicken Stir-Fry"
+              id="recipeImage"
+            >
+
+            <!-- Rating Badge -->
+            <div class="rating-badge">
+              ⭐ <strong id="recipeRating">4.6</strong>
+              <span id="recipeReviews">(278 reviews)</span>
+            </div>
+
+            <!-- Recipe Information -->
+            <div class="recipe-info">
+
+              <div class="info-item">
+                <i class="fa-solid fa-clock text-warning"></i>
+                <span>Prep Time</span>
+                <strong id="prepTime">15 min</strong>
+              </div>
+
+              <div class="info-item">
+                <i class="fa-solid fa-fire text-danger"></i>
+                <span>Cook Time</span>
+                <strong id="cookTime">20 min</strong>
+              </div>
+
+              <div class="info-item">
+                <i class="fa-solid fa-users text-primary"></i>
+                <span>Servings</span>
+                <strong id="servings">4 people</strong>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Content -->
+        <div class="col-md-7">
+          <div class="card-body p-4">
+
+            <h5 class="card-title fw-bold" id="recipeTitle">
+              Chicken Stir-Fry
+            </h5>
+
+            <p class="text-secondary" id="recipeDescription">
+              Quick and healthy stir-fry with colorful vegetables
+            </p>
+
+            <!-- Tabs Navigation -->
+            <ul class="nav nav-tabs mt-4" id="recipeTabs" role="tablist">
+
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link active"
+                  id="ingredientsTab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#ingredientsContent"
+                  type="button"
+                  role="tab"
+                >
+                  Ingredients
+                </button>
+              </li>
+
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="instructionsTab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#instructionsContent"
+                  type="button"
+                  role="tab"
+                >
+                  Instructions
+                </button>
+              </li>
+
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="nutritionTab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#nutritionContent"
+                  type="button"
+                  role="tab"
+                >
+                  Nutrition
+                </button>
+              </li>
+
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="tipsTab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#tipsContent"
+                  type="button"
+                  role="tab"
+                >
+                  Chef's Tips
+                </button>
+              </li>
+
+            </ul>
+
+            <!-- Tab Content -->
+            <div class="tab-content p-3 mt-3 bg-light rounded-3">
+
+              <!-- Ingredients -->
+              <div
+                class="tab-pane fade show active"
+                id="ingredientsContent"
+                role="tabpanel"
+              >
+                <p>🟠 500g chicken breast, sliced</p>
+                <p>🟠 2 bell peppers, sliced</p>
+                <p>🟠 1 broccoli head, florets</p>
+                <p>🟠 2 carrots, julienned</p>
+              </div>
+
+              <!-- Instructions -->
+              <div
+                class="tab-pane fade"
+                id="instructionsContent"
+                role="tabpanel"
+              >
+                <h6>Cooking Instructions</h6>
+                <ol>
+                  <li>Cut the chicken into small pieces.</li>
+                  <li>Heat oil in a large pan.</li>
+                  <li>Add chicken and cook until golden.</li>
+                  <li>Add vegetables and stir-fry for 5 minutes.</li>
+                  <li>Add your favorite sauce and serve hot.</li>
+                </ol>
+              </div>
+
+              <!-- Nutrition -->
+              <div
+                class="tab-pane fade"
+                id="nutritionContent"
+                role="tabpanel"
+              >
+                <h6>Nutrition Information</h6>
+                <p>Calories: 350 kcal</p>
+                <p>Protein: 35g</p>
+                <p>Carbohydrates: 20g</p>
+                <p>Fat: 12g</p>
+              </div>
+
+              <!-- Chef's Tips -->
+              <div
+                class="tab-pane fade"
+                id="tipsContent"
+                role="tabpanel"
+              >
+                <h6>Chef's Tips</h6>
+                <ul>
+                  <li>Don't overcook the vegetables.</li>
+                  <li>Use high heat for better stir-frying.</li>
+                  <li>Add soy sauce for extra flavor.</li>
+                  <li>Cut vegetables into similar sizes.</li>
+                </ul>
+              </div>
+
+            </div>
+
+            <!-- Try Another Recipe Button -->
+            <button onclick="displayRandomRecipe()" class="try-recipe-btn" id="tryRecipeBtn">
+              <i class="fa-solid fa-rotate"></i>
+              Try Another Recipe
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
     <script src="https://kit.fontawesome.com/c23c1e844c.js"></script>
     <script src="bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
   </body>
 </html>
